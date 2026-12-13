@@ -1,0 +1,5 @@
+,Data_Type,Total_Records,Missing_Values,Missing_Percentage,Unique_Values,Completeness
+Test_ID,int64,6,0,0.0,5,100.0
+Execution_Time,float64,6,1,16.67,4,83.33
+Memory_Usage,float64,6,1,16.67,4,83.33
+Result,str,6,0,0.0,2,100.0
